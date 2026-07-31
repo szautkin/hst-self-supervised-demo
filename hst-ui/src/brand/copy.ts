@@ -23,6 +23,18 @@ export const paperYear = 2026;
 export const paperTitle =
   "A Self-Supervised Framework for Scalable Content-Based Search in Astronomical Data Archives";
 
+/**
+ * Data-provider attribution (CADC / CANFAR).
+ * Full acknowledgement from https://www.canfar.net/en/
+ */
+export const dataAttributionLead =
+  "This demo uses observation metadata, previews, and DataLink products from HST archives via CANFAR / CADC.";
+export const canfarLabel = "CANFAR";
+export const cadcLabel = "CADC";
+/** Official CANFAR acknowledgement text. */
+export const dataAttributionAck =
+  "The authors acknowledge the use of the Canadian Advanced Network for Astronomy Research (CANFAR) Science Platform operated by the Canadian Astronomy Data Centre (CADC) and the Digital Research Alliance of Canada, with support from the National Research Council of Canada (NRC), the Canadian Space Agency (CSA), CANARIE, and the Canadian Foundation for Innovation (CFI).";
+
 export const copyrightNotice = `© ${paperYear} ${productName}`;
 
 export const shareText = `${productName} — ${paperAuthors} (${paperYear})`;

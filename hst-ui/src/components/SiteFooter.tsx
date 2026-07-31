@@ -1,6 +1,12 @@
 import { Github } from "lucide-react";
 import {
+  cadcLabel,
+  cadcUrl,
+  canfarLabel,
+  canfarUrl,
   copyrightNotice,
+  dataAttributionAck,
+  dataAttributionLead,
   demoGithubUrl,
   footerBlurb,
   githubDemoLabel,
@@ -30,6 +36,38 @@ export function SiteFooter() {
               <cite className="not-italic">{paperTitle}</cite>
             </a>
             .
+          </p>
+          <p className="m-0 max-w-3xl leading-relaxed">
+            {dataAttributionLead}{" "}
+            <a
+              href={canfarUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-primary underline-offset-2 hover:underline"
+            >
+              {canfarLabel}
+            </a>
+            {" · "}
+            <a
+              href={cadcUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-primary underline-offset-2 hover:underline"
+            >
+              {cadcLabel}
+            </a>
+            .
+          </p>
+          <p className="m-0 max-w-3xl text-xs leading-relaxed text-muted-foreground">
+            {dataAttributionAck}{" "}
+            <a
+              href={canfarUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-primary underline-offset-2 hover:underline"
+            >
+              canfar.net
+            </a>
           </p>
           <p className="m-0 text-xs text-muted-foreground">{copyrightNotice}</p>
         </div>

@@ -11,6 +11,10 @@ export const SITE_URL = (envSiteUrl || "https://hst-mpp.testapp.ca/").replace(/\
 export const paperModelGithubUrl = "https://github.com/hossteim/HST-Self-Supervised";
 export const demoGithubUrl = "https://github.com/szautkin/hst-self-supervised-demo";
 
+/** Canadian Astronomy Data Centre / CANFAR services used for HST archive access. */
+export const canfarUrl = "https://www.canfar.net/en/";
+export const cadcUrl = "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/";
+
 export const ogImageUrl = `${SITE_URL}og-image.png`;
 export const logoPublicPath = "/logo.png";
 

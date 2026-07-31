@@ -17,6 +17,10 @@ Interactive demo of a self-supervised framework for scalable content-based searc
 Lead author of the research: **H. Teimoorinia** (Teimoorinia et al., 2026).  
 Demo implementation: **Serhii Zautkin**.
 
+**Data attribution:** This demo uses observation metadata, previews, and DataLink products from HST archives via [CANFAR](https://www.canfar.net/en/) / [CADC](https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/).
+
+> The authors acknowledge the use of the Canadian Advanced Network for Astronomy Research ([CANFAR](https://www.canfar.net/en/)) Science Platform operated by the Canadian Astronomy Data Centre ([CADC](https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/)) and the Digital Research Alliance of Canada, with support from the National Research Council of Canada (NRC), the Canadian Space Agency (CSA), CANARIE, and the Canadian Foundation for Innovation (CFI).
+
 ---
 
 ## Stack
@@ -83,5 +87,6 @@ Full contract and ops notes: [`DEPLOYMENT.md`](DEPLOYMENT.md).
 
 - Research model & paper repository: [HST-Self-Supervised](https://github.com/hossteim/HST-Self-Supervised)
 - Citation: Teimoorinia et al. (2026), *A Self-Supervised Framework for Scalable Content-Based Search in Astronomical Data Archives*
+- Archive services: [CANFAR](https://www.canfar.net/en/), [CADC](https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/)
 
 © 2026 HST Self-Supervised Demo
