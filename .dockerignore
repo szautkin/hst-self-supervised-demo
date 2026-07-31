@@ -1,0 +1,16 @@
+node_modules
+hst-ui/node_modules
+npm-debug.log
+dist
+.git
+.gitignore
+deploy/certbot/conf
+deploy/certbot/www
+# Keep v1 sqlite out of the image; allow data_source_v2
+data_source/**/*.sqlite
+data_source/cluster_samples
+*.md
+!data_source_v2/README.md
+agent-transcripts
+.cursor
+**/.DS_Store

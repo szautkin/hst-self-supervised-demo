@@ -1,0 +1,49 @@
+node_modules/
+dist/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+.deploy/
+.cursor/
+.python_deps/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+
+# TLS / ACME (host-only)
+deploy/certbot/conf/
+deploy/certbot/www/
+
+# Local nginx leftovers
+deploy/nginx/*.bak*
+deploy/nginx/default.conf.pre-*
+deploy/nginx/html/codebg/
+
+# Vite UI build output (produced by `cd hst-ui && npm run build`)
+# Dockerfile.nginx copies this path after a local/CI UI build.
+deploy/nginx/html/hst-ui/*
+!deploy/nginx/html/hst-ui/.gitkeep
+
+# Host pack artifacts
+deploy/host/*.tgz
+
+# Internal planning notes
+PLAN_*.md
+
+# Duplicate brand source (canonical: assets/logo.png)
+/asset.png
+
+# Large / generated data artifacts
+data/
+data_source/*.sqlite
+data_source/*.csv
+data_source/cluster_samples/
+data_source_v2/*.sqlite
+storage/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+scripts/testdata/*.sqlite

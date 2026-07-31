@@ -1,0 +1,20 @@
+[Unit]
+Description=HST Cluster Mapping Service
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/starry/projects/hst-cluster
+Environment=NODE_ENV=production
+Environment=PORT=8080
+Environment=HST_CLUSTER_DB=/home/starry/projects/hst-cluster/data_source_v2/hst_cluster.sqlite
+Environment=HST_CLUSTER_SAMPLES_DIR=/home/starry/projects/hst-cluster/data_source_v2/cluster_samples
+Environment=SAMPLE_IMAGE_BASE_URL=/cluster-samples
+ExecStart=/usr/bin/node /home/starry/projects/hst-cluster/dist/server.js
+Restart=on-failure
+RestartSec=5
+User=starry
+Group=starry
+
+[Install]
+WantedBy=multi-user.target

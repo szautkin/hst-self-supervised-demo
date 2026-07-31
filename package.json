@@ -1,0 +1,49 @@
+{
+  "name": "hst-cluster",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run test:fixture && NODE_OPTIONS=--experimental-vm-modules jest --runInBand --forceExit",
+    "test:fixture": "PYTHONPATH=\".python_deps:scripts:$PYTHONPATH\" python3 scripts/build_merge_fixtures.py && PYTHONPATH=\".python_deps:scripts:$PYTHONPATH\" python3 -c \"from pathlib import Path; from merge_faiss_votable_to_sqlite import merge; merge(Path('scripts/testdata/faiss_mini.parquet'), Path('scripts/testdata/votable_mini.xml'), Path('tests/fixtures/hst_cluster.sqlite'), force=True, hit_rate_guard=False, progress_every=0)\" && python3 scripts/seed_fixture_samples.py",
+    "test:merge": "PYTHONPATH=\".python_deps:scripts:$PYTHONPATH\" python3 -m pytest scripts/test_merge_faiss_votable.py scripts/test_enrich_cluster_samples.py -q",
+    "test:merge:v2": "PYTHONPATH=\".python_deps:scripts:$PYTHONPATH\" python3 -m pytest scripts/test_merge_map2_votable.py scripts/test_enrich_cluster_samples_v2.py scripts/test_build_column_value_collections.py -q",
+    "dev": "tsx src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "merge:db": "PYTHONPATH=\".python_deps:scripts:$PYTHONPATH\" python3 -u scripts/merge_faiss_votable_to_sqlite.py --force",
+    "merge:db:v2": "PYTHONPATH=\".python_deps:scripts:$PYTHONPATH\" python3 -u scripts/merge_map2_votable_to_sqlite.py --force",
+    "vocab:collections:v2": "PYTHONPATH=\".python_deps:scripts:$PYTHONPATH\" python3 scripts/build_column_value_collections.py --force",
+    "enrich:samples": "PYTHONPATH=\".python_deps:scripts:$PYTHONPATH\" python3 scripts/enrich_cluster_sample_images.py",
+    "enrich:samples:v2": "PYTHONPATH=\".python_deps:scripts:$PYTHONPATH\" python3 scripts/enrich_cluster_samples_v2.py",
+    "thumbs:samples": "PYTHONPATH=\".python_deps:scripts:$PYTHONPATH\" python3 scripts/generate_cluster_thumbs.py",
+    "thumbs:samples:v2": "PYTHONPATH=\".python_deps:scripts:$PYTHONPATH\" python3 scripts/generate_cluster_thumbs.py --src data_source_v2/cluster_samples",
+    "brand:assets": "node scripts/generate-brand-assets.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "csv-parse": "^6.1.0",
+    "express": "^5.2.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/express": "^5.0.6",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.2.3",
+    "jest": "^30.4.2",
+    "ts-jest": "^29.4.6",
+    "tsx": "^4.23.1",
+    "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "brace-expansion": "5.0.9",
+    "esbuild": "0.28.1",
+    "minimatch": "10.2.6"
+  }
+}

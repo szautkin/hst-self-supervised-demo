@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Brand fonts: keep in sync with hst-ui/src/brand/fonts.ts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&family=Roboto+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#105050" />
+    <title>HST Self-Supervised Demo · Teimoorinia et al. (2026)</title>
+    <meta
+      name="description"
+      content="Demo for “A Self-Supervised Framework for Scalable Content-Based Search in Astronomical Data Archives” (Teimoorinia et al., 2026). Explore Hubble ST image clusters produced by the framework."
+    />
+    <link rel="canonical" href="https://hst-mpp.testapp.ca/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="HST Self-Supervised Demo" />
+    <meta property="og:title" content="HST Self-Supervised Demo · Teimoorinia et al. (2026)" />
+    <meta
+      property="og:description"
+      content="Demo for “A Self-Supervised Framework for Scalable Content-Based Search in Astronomical Data Archives” (Teimoorinia et al., 2026). Explore Hubble ST image clusters produced by the framework."
+    />
+    <meta property="og:url" content="https://hst-mpp.testapp.ca/" />
+    <meta property="og:image" content="https://hst-mpp.testapp.ca/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="HST Self-Supervised Demo · Teimoorinia et al. (2026)" />
+    <meta
+      name="twitter:description"
+      content="Demo for “A Self-Supervised Framework for Scalable Content-Based Search in Astronomical Data Archives” (Teimoorinia et al., 2026). Explore Hubble ST image clusters produced by the framework."
+    />
+    <meta name="twitter:image" content="https://hst-mpp.testapp.ca/og-image.png" />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("hst-ui-theme");
+          var mode =
+            stored === "light" || stored === "dark"
+              ? stored
+              : window.matchMedia("(prefers-color-scheme: dark)").matches
+                ? "dark"
+                : "light";
+          if (mode === "dark") document.documentElement.classList.add("dark");
+          else document.documentElement.classList.remove("dark");
+          document.documentElement.style.colorScheme = mode;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

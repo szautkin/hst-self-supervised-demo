@@ -1,0 +1,185 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Fallback tokens mirror hst-ui/src/brand/palette.ts (runtime: applyBrandCssVars). */
+:root {
+  /* Keep in sync with hst-ui/src/brand/radius.ts */
+  --radius: 0.75rem;
+  --background: #f4faf8;
+  --foreground: #0f1f22;
+  --card: #ffffff;
+  --card-foreground: #0f1f22;
+  --popover: #ffffff;
+  --popover-foreground: #0f1f22;
+  --primary: #105050;
+  --primary-foreground: #f4faf8;
+  --secondary: #e4f1eb;
+  --secondary-foreground: #105050;
+  --muted: #e8f2ee;
+  --muted-foreground: #4a656c;
+  --accent: #90c060;
+  --accent-foreground: #0f1f22;
+  --destructive: #b42318;
+  --destructive-foreground: #ffffff;
+  --success: #d9f0df;
+  --success-foreground: #14532d;
+  --warning: #fef3c7;
+  --warning-foreground: #92400e;
+  --border: #c9ddd6;
+  --input: #c9ddd6;
+  --ring: #539782;
+  --page-wash-from: #e8f6f1;
+  --page-wash-via: #f3faf4;
+  --page-wash-to: #eef8e4;
+  --image-stage: #0b1618;
+  --image-stage-foreground: #d1d5db;
+  --cluster-ribbon-blue: #0057b7;
+  --cluster-ribbon-blue-fg: #f8f9fa;
+  --cluster-ribbon-yellow: #ffdd00;
+  --cluster-ribbon-yellow-fg: #1a1a1a;
+  --cluster-ribbon-exclude: #cc0000;
+  --cluster-icon-backdrop: #1a1a1a;
+  --brand-font-sans: "Roboto", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Helvetica, Arial,
+    sans-serif;
+  --brand-font-mono: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+}
+
+.dark {
+  --background: #0b1618;
+  --foreground: #e8f2ee;
+  --card: #122226;
+  --card-foreground: #e8f2ee;
+  --popover: #122226;
+  --popover-foreground: #e8f2ee;
+  --primary: #7ec98a;
+  --primary-foreground: #0b1618;
+  --secondary: #1a3034;
+  --secondary-foreground: #d5ebe3;
+  --muted: #1a3034;
+  --muted-foreground: #9bb4ab;
+  --accent: #a8d978;
+  --accent-foreground: #0b1618;
+  --destructive: #f97066;
+  --destructive-foreground: #0b1618;
+  --success: #14532d;
+  --success-foreground: #bbf7d0;
+  --warning: #78350f;
+  --warning-foreground: #fde68a;
+  --border: #2a4248;
+  --input: #2a4248;
+  --ring: #7ec98a;
+  --page-wash-from: #0b1618;
+  --page-wash-via: #102022;
+  --page-wash-to: #0f1c18;
+  --image-stage: #050a0b;
+  --image-stage-foreground: #d1d5db;
+}
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --font-sans: var(--brand-font-sans);
+  --font-mono: var(--brand-font-mono);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-page-wash-from: var(--page-wash-from);
+  --color-page-wash-via: var(--page-wash-via);
+  --color-page-wash-to: var(--page-wash-to);
+  --color-image-stage: var(--image-stage);
+  --color-image-stage-foreground: var(--image-stage-foreground);
+  --color-cluster-ribbon-blue: var(--cluster-ribbon-blue);
+  --color-cluster-ribbon-blue-fg: var(--cluster-ribbon-blue-fg);
+  --color-cluster-ribbon-yellow: var(--cluster-ribbon-yellow);
+  --color-cluster-ribbon-yellow-fg: var(--cluster-ribbon-yellow-fg);
+  --color-cluster-ribbon-exclude: var(--cluster-ribbon-exclude);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+    box-sizing: border-box;
+  }
+
+  html,
+  body,
+  #root {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .page-wash {
+    background-image: linear-gradient(
+      135deg,
+      var(--page-wash-from),
+      var(--page-wash-via),
+      var(--page-wash-to)
+    );
+  }
+
+  .panel-safe {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+    padding-left: env(safe-area-inset-left, 0px);
+    padding-right: env(safe-area-inset-right, 0px);
+  }
+}
+
+/* Exclude mark: ring uses --cluster-ribbon-exclude (icon in ClusterTile). */
+.cluster-tile-exclude-ring {
+  --tw-ring-color: var(--cluster-ribbon-exclude);
+  box-shadow:
+    0 0 0 2px var(--cluster-ribbon-exclude),
+    0 0 10px color-mix(in srgb, var(--cluster-ribbon-exclude) 40%, transparent);
+}
+
+.cluster-tile-label-top {
+  color: var(--cluster-ribbon-blue-fg);
+  /* Blue wash: right → left (~30% less transparent than prior 95/45) */
+  background-image: linear-gradient(
+    to left,
+    color-mix(in srgb, var(--cluster-ribbon-blue) 100%, transparent),
+    color-mix(in srgb, var(--cluster-ribbon-blue) 62%, transparent)
+  );
+}
+
+.cluster-tile-label-bottom {
+  color: var(--cluster-ribbon-yellow-fg);
+  /* Yellow wash: left → right (~30% less transparent than prior 95/45) */
+  background-image: linear-gradient(
+    to right,
+    color-mix(in srgb, var(--cluster-ribbon-yellow) 100%, transparent),
+    color-mix(in srgb, var(--cluster-ribbon-yellow) 62%, transparent)
+  );
+}

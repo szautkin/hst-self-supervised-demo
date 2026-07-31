@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE xmlns="http://www.ivoa.net/xml/VOTable/v1.3" version="1.4">
+  <RESOURCE type="results">
+    <INFO name="QUERY_STATUS" value="OK"/>
+    <TABLE>
+      <FIELD name="&quot;Preview&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Collection&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Proposal Project&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Obs. ID&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Product ID&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;RA (J2000.0)&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Dec. (J2000.0)&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Target Name&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Start Date&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Int. Time&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Instrument&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Filter&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Cal. Lev.&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Obs. Type&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Proposal ID&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;P.I. Name&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Min. Wavelength&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Max. Wavelength&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Data Release&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Field of View&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Shape&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Pixel Scale&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Resolving Power&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;End Date&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Data Type&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Moving Target&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Provenance Name&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Provenance Keywords&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Intent&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Target Type&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Target Standard&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Target Keywords&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Meta Release&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Sequence Number&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Algorithm Name&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Proposal Title&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Proposal Keywords&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;IQ&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Instrument Keywords&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Tau&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Molecule&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Transition&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Band&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Prov. Reference&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Prov. Version&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Prov. Project&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Prov. Producer&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Prov. Run ID&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Prov. Last Executed&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Prov. Inputs&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Rest-frame Energy&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Quality&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;planeID&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;DOWNLOADABLE&quot;" datatype="char" arraysize="*"/>
+      <FIELD name="&quot;Publisher ID&quot;" datatype="char" arraysize="*"/>
+      <DATA>
+        <TABLEDATA>
+        <TR><TD>caom:HST/fixture_a</TD><TD>HST</TD><TD/><TD>fixture_a</TD><TD>fixture_a-PRODUCT</TD><TD>10.5</TD><TD>-20.1</TD><TD>TGT-fixture_a</TD><TD/><TD/><TD>ACS/WFC</TD><TD>F814W</TD><TD>3</TD><TD/><TD>10000</TD><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD>ivo://cadc.nrc.ca/mirror/HST?fixture_a/PRODUCT</TD></TR>
+        <TR><TD>caom:HST/fixture_b</TD><TD>HST</TD><TD/><TD>fixture_b</TD><TD>fixture_b-PRODUCT</TD><TD>10.5</TD><TD>-20.1</TD><TD>TGT-fixture_b</TD><TD/><TD/><TD>ACS/WFC</TD><TD>F814W</TD><TD>3</TD><TD/><TD>10000</TD><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD>ivo://cadc.nrc.ca/mirror/HST?fixture_b/PRODUCT</TD></TR>
+        <TR><TD>caom:HST/fixture_c</TD><TD>HST</TD><TD/><TD>fixture_c</TD><TD>fixture_c-PRODUCT</TD><TD>10.5</TD><TD>-20.1</TD><TD>TGT-fixture_c</TD><TD/><TD/><TD>ACS/WFC</TD><TD>F814W</TD><TD>3</TD><TD/><TD>10000</TD><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD>ivo://cadc.nrc.ca/mirror/HST?fixture_c/PRODUCT</TD></TR>
+        <TR><TD>caom:HST/fixture_d</TD><TD>HST</TD><TD/><TD>fixture_d</TD><TD>fixture_d-PRODUCT</TD><TD>10.5</TD><TD>-20.1</TD><TD>TGT-fixture_d</TD><TD/><TD/><TD>ACS/WFC</TD><TD>F814W</TD><TD>3</TD><TD/><TD>10000</TD><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD>ivo://cadc.nrc.ca/mirror/HST?fixture_d/PRODUCT</TD></TR>
+        <TR><TD>caom:HST/fixture_a</TD><TD>HST</TD><TD/><TD>fixture_a</TD><TD>fixture_a-PRODUCT</TD><TD>10.5</TD><TD>-20.1</TD><TD>TGT-fixture_a</TD><TD/><TD/><TD>ACS/WFC</TD><TD>F814W</TD><TD>3</TD><TD/><TD>10000</TD><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD>science</TD><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD>ivo://cadc.nrc.ca/mirror/HST?fixture_a/PRODUCT</TD></TR>
+        <TR><TD>caom:HST/other</TD><TD>HST</TD><TD/><TD>other</TD><TD>other-PRODUCT</TD><TD>10.5</TD><TD>-20.1</TD><TD>TGT-other</TD><TD/><TD/><TD>ACS/WFC</TD><TD>F814W</TD><TD>3</TD><TD/><TD>10000</TD><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD>ivo://cadc.nrc.ca/mirror/HST?other/PRODUCT</TD></TR>
+        <TR><TD>caom:HST/empty_pub</TD><TD>HST</TD><TD/><TD>empty_pub</TD><TD>empty_pub-PRODUCT</TD><TD>10.5</TD><TD>-20.1</TD><TD>TGT-empty_pub</TD><TD/><TD/><TD>ACS/WFC</TD><TD>F814W</TD><TD>3</TD><TD/><TD>10000</TD><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/><TD/></TR>
+        </TABLEDATA>
+      </DATA>
+    </TABLE>
+  </RESOURCE>
+</VOTABLE>

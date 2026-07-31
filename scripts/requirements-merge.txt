@@ -1,0 +1,4 @@
+pyarrow>=14
+lxml>=4.9
+Pillow>=10
+pytest>=7

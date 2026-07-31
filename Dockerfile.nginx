@@ -1,0 +1,5 @@
+FROM nginx:1.27-alpine
+# HST-only site: UI at / , API proxied at /api/
+COPY deploy/nginx/hst-mpp.conf /etc/nginx/conf.d/default.conf
+COPY deploy/nginx/html/hst-ui/ /usr/share/nginx/html/
+EXPOSE 80 443

@@ -1,0 +1,21 @@
+{
+  "name": "HST Self-Supervised Demo",
+  "short_name": "HST-SS Demo",
+  "description": "Demo for a self-supervised framework for scalable content-based search in astronomical data archives (Teimoorinia et al., 2026).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4faf8",
+  "theme_color": "#105050",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
